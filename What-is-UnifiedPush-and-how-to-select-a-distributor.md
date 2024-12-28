@@ -11,3 +11,6 @@ The whole project is about implementing a free and opensource infrastructure whi
 
 # How to select a distributor?
 If you already have a distributor installed choose this distributor in the section menu. If you do not have a distributor installed, take a look at the overview which distributors are available for your platform. [To the overview](https://unifiedpush.org/users/distributors)
+
+# for nfty: Which default server should I use?
+It is not recommended to use the default server. You can, e.g., select the server from KDE: 'https://unifiedpush.kde.org/'. You can choose the default server in the settings of nifty.
