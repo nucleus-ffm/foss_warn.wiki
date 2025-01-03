@@ -12,7 +12,7 @@ The new version brings the following changes:
 - bug fixes
 
 ### CAP data structure
-As I started the project, I wasn't aware of the CAP standard, so I implemented the data structure as I thought would be the best. Later, I noticed that there is CAP and that I should follow this format internally. Also, with the new FPAS infrastructure in mind, I had to rebuild the data structure to follow the cap format.
+As I started the project, I wasn't aware of the CAP standard, so I implemented the data structure as I thought would be the best. Later, I noticed that there is CAP and that I should follow this format internally. Also, with the new FPAS infrastructure in mind, I had to rebuild the data structure to follow the cap format. As consequence of the new data structure and to improve the code quality, I also removed the old legacy api which was still used to display all alerts if the option "display all available alerts" was activated. This was replaced by the new API.
 
 ### The new map View
 This features was on the wish list since the beginning of this project. For a long time, this feature was blocked because I was unsure which OpenStreetMap tiles server (aka. the server that gives you the rendered PNGs with the map on it) I could use without any budget. I got the hint that I could use the official server with their permission. So, I asked and got permission. 
