@@ -9,6 +9,7 @@ The new version brings the following changes:
 - a map view
 - an error logger
 - preparations for version 1.0.0 for the FOSS Public Alert Server
+- thread view of updated alerts
 - bug fixes
 
 ### CAP data structure
@@ -28,6 +29,9 @@ One feature that makes debugging a lot easier is the new error logger. The error
 
 ### Preparation for FPAS
 This version will be the last version with direct support for the Nina-APIs. Starting with version 1.0.0 FOSSWarn will completely switch to our new FOSS Public Alert Server. Volker Krause and I are developing this server, which will feature emergency alerts for over 100 countries and push notifications via unifiedPush. This release already contains a lot of code changes for FPAS, but is not activated in this release yet. One of the preparations that is already visible is the new view to select a place. You can find the dialog as `feature preview` in the development settings. The new view searches with nomination for places and lets the user choose a polygon on the map, which will then be subscribed for. 
+
+### Thread view of updated alerts
+FOSSWarn now displays only the latest alert in the overview. If there are any previous alerts, the alert will have an additional icon that leads to a thread view of the current and all previous alerts. Notice: If the previous alert is removed from the server, FOSSWarn will not display it anymore. 
 
 
 ### Bugfixes
