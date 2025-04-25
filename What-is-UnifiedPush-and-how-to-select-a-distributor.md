@@ -9,8 +9,12 @@ In previous version of FOSSWarn, the app has used a polling service to check if 
 # Why not use goggle' push infrastructure
 The whole project is about implementing a free and opensource infrastructure whithout the need for proprietary components. But you can select a Distributor which uses goggle if you really want.  
 
-# How to select a distributor?
-If you already have a distributor installed choose this distributor in the section menu. If you do not have a distributor installed, take a look at the overview which distributors are available for your platform. [To the overview](https://unifiedpush.org/users/distributors)
+# Install a distributor
+## Android
+If you already have a distributor installed choose this distributor in the selection menu. If you do not have a distributor installed, take a look at the overview which distributors are available for your platform. [To the overview](https://unifiedpush.org/users/distributors). If you don't know which one to choose, try `nfty`.
+
+## Linux
+For Linux there is only `kunifiedpush` available. The package is available for most platforms. [Here](https://repology.org/project/kunifiedpush/versions), you can check if your distro has the package. (you need at least version `25.04.0`)
 
 # for nfty: Which default server should I use?
 It is not recommended to use the default server. You can, e.g., select the server from KDE: 'https://unifiedpush.kde.org/'. You can choose the default server in the settings of nfty.
