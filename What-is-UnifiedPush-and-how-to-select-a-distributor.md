@@ -17,4 +17,6 @@ If you already have a distributor installed choose this distributor in the selec
 For Linux there is only `kunifiedpush` available. The package is available for most platforms. [Here](https://repology.org/project/kunifiedpush/versions), you can check if your distro has the package. (you need at least version `25.04.0`)
 
 # for nfty: Which default server should I use?
-It is not recommended to use the default server. You can, e.g., select the server from KDE: 'https://unifiedpush.kde.org/'. You can choose the default server in the settings of nfty.
+**Do not use the default (ntfy.sh) server.** This server has a rate limit of 250 notifications per day for each publisher. We can therefore not accept subscriptions with this push server. Please change the default server in the settings of the ntfy app and select, e.g., `https://unifiedpush.kde.org`. 
+
+If you don't change the server, the default FOSS Public Alert Server instance will not accept any subscriptions with this server. So if you get the error message `Your UnifiedPush Server ntfy.sh is blocked`, please check the ntfy app and change the default server. You can reset the push configuration in FOSS Warn under developer options and "troubleshoot notifications."
