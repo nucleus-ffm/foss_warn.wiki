@@ -13,10 +13,14 @@ The whole project is about implementing a free and opensource infrastructure whi
 ## Android
 If you already have a distributor installed choose this distributor in the selection menu. If you do not have a distributor installed, take a look at the overview which distributors are available for your platform. [To the overview](https://unifiedpush.org/users/distributors). If you don't know which one to choose, try `nfty`.
 
-## Linux
-For Linux there is only `kunifiedpush` available. The package is available for most platforms. [Here](https://repology.org/project/kunifiedpush/versions), you can check if your distro has the package. (you need at least version `25.04.0`)
-
-# for nfty: Which default server should I use?
+### for nfty: Which default server should I use?
 **Do not use the default (ntfy.sh) server.** This server has a rate limit of 250 notifications per day for each publisher. We can therefore not accept subscriptions with this push server. Please change the default server in the settings of the ntfy app and select, e.g., `https://unifiedpush.kde.org`. 
 
 If you don't change the server, the default FOSS Public Alert Server instance will not accept any subscriptions with this server. So if you get the error message `Your UnifiedPush Server ntfy.sh is blocked`, please check the ntfy app and change the default server. You can reset the push configuration in FOSS Warn under developer options and "troubleshoot notifications."
+
+### Conversations as distributor
+Please note that there is an issue with Conversations as UP distributor for FOSSWarn. This issue is tracked in [#226](https://github.com/nucleus-ffm/foss_warn/issues/226). We are trying to fix that soon. In the meantime, please use a different UnifiedPush distributor.
+
+
+## Linux
+For Linux there is only `kunifiedpush` available. The package is available for most platforms. [Here](https://repology.org/project/kunifiedpush/versions), you can check if your distro has the package. (you need at least version `25.04.0`)
