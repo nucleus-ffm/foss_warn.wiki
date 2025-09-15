@@ -120,5 +120,11 @@ Die ganze Infrastruktur ist noch neu und daher kann es noch ab und an sein, dass
 
 2. Versuchen Sie einen anderen Distributor wie sunup oder NextPush.
 
+Um den UnifiedPush distributor zu wechslen, gehen Sie in die Einstellungen von FOSSWarn -> Entwicklereinstellungen -> Fehlerbehebung bei Benachrichtigungen. Dort können Sie mit dem einem Klick auf `Push Setup zurücksetzen` den Distributor wechseln. 
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/e8958938-28a7-4c8c-b2f4-c296d3424723" />
+(Die hier angezeigten Keys sollten Sie nicht öffentlich teilen)
+
+
 
 
