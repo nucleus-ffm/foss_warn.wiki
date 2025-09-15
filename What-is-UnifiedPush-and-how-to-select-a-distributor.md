@@ -25,7 +25,7 @@ For Linux there is only `kunifiedpush` available. The package is available for m
 
 
 ---
-**German**
+**German - These step-by-step instructions will be translated into English as soon as time permits.**
 
 ### Schritt für Schritt Anleitung wie man FOSSWarn mit Push Benachrichtigungen einrichtet
 
