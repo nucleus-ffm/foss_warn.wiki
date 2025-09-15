@@ -1,5 +1,3 @@
-**Draft. Not ready for production**
-
 # What is UnifiedPush?
 [UnifiedPush](https://unifiedpush.org/) is a set of tool for push-notifications. Instead of polling, the client receive a push-notification and wakes up to perform an action. FOSSWarn uses unifiedPush to inform the client that an alert for the subscription occurred and the client can inform the user about that.
 
@@ -24,3 +22,103 @@ Please note that there is an issue with Conversations as UP distributor for FOSS
 
 ## Linux
 For Linux there is only `kunifiedpush` available. The package is available for most platforms. [Here](https://repology.org/project/kunifiedpush/versions), you can check if your distro has the package. (you need at least version `25.04.0`)
+
+
+---
+**German**
+
+### Schritt für Schritt Anleitung wie man FOSSWarn mit Push Benachrichtigungen einrichtet
+
+Schritt 1: FOSSWarn update installieren. 
+Öffnen Sie F-Droid und schauen Sie unter Updates nach einem neuen Update für die FOSSWarn app. Klicken Sie auf die App und dann auf `Aktualisieren`
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/2e0bb237-6ee2-4a46-85fd-5d4b6becbea0" />
+
+Schritt 2: Installieren Sie einen UnifiedPush Distributor
+Für das neue Update und um in Zukunft Push Benachrichtigungen zu erhalten, brauchen Sie einen UnifiedPush distributor. Dieser Distributor ist eine weitere App auf ihrem Gerät, der für alle Apps die UnifiedPush verwenden, die nötigen Funktionen für Push Benachrichtigungen bereitstellt. 
+
+Für UnifiedPush gibt es mehrere Distrubutoren, die Sie verwenden können. Die am meisten verwendeten sind: 
+
+- ntfy (benötigt eine Änderung des Standardservers)
+- sunUp (von Mozilla)
+- NextPush (braucht eine eigene Nextcloud und dort ein Plugin)
+- Conversations (durch ein Problem, aktuell nicht verwendbar mit FOSSWarn, wir arbeiten an einer Lösung)
+
+Im folgenen werden wir die Einrichtung sowohl mit der ntfy app als auch mit der App sunup zeigen.
+
+### ntfy app
+Schritt 3.1: installieren der ntfy app: 
+Öffnen Sie den F-Droid App-Store und suchen Sie nach der App "ntfy". Klicken Sie auf `Installieren`.
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/c2a948c4-1e22-48d7-87b7-b9956f12d66d" />
+
+Öffnen Sie anschließend die App ntfy indem Sie auf `öffnen` klicken oder App in ihrem App launcher suchen. 
+
+Die App fragt nun als Erstes nach Ihrer Berechtigung für Benachrichtigungen. Wählen Sie `Zulassen`.
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/23387f84-d5c6-48d4-912e-8308ff8eac9a" />
+
+Sie sehen nun die Übersichtsseite der ntfy app. Bisher gibt es dort nichts zu sehen, da noch keine Themen abonniert sind. Für FOSSWarn ist es nun nötig, den Standard-Server zu ändern. Der voreingestellte Server erlaubt unserem Server nicht genug Benachrichtigungen am Tag zu verschicken und kann daher nicht verwendet werden. Um den Server umzustellen, klicken Sie auf die drei Punkte oben rechts und wählen Sie `Einstellungen`
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/8d5f0f0c-2639-42a6-baff-064289e87389" />
+
+Scrollen Sie etwas runter bis zu dem Menüpunkt `Standard-Server`. Dort sehen Sie, dass der voreingestellte Server `ntfy.sh` ist. 
+
+Klicken Sie auf dem Menüpunkt. In dem Textfenster können Sie nun einen neuen Server eintragen. Es gibt einige frei nutzbare Server, die Sie hier eintragen können. Wir stellen bspw zusammen mit KDE den Server `https://unifiedpush.kde.org` zur Verfügung. Tragen Sie diesen Server in das Textfeld ein und bestätigen Sie den Dialog mit `ok`.
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/24efc1b3-9842-43b5-a539-d73f94cfe2df" />
+
+### Sunup app
+Bei der Sunup app suchen Sie in F-Droid genauso wie für die ntfy app und installieren Sie diese App. Nach dem Öffnen, fragt die App in einem Dialog nach einigen Berechtigungen. Klicken Sie auf `OK`
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/a35730f5-8f21-4472-8cbf-529d9c5c2712" />
+
+Im Folgenden fragt die App nach der Berechtigungen, Ihnen Benachrichtigungen zu schicken. Klicken Sie hier auf `Zulassen`. Anschließend fragt die App noch nach der Berechtigung von der Batterie-Optimierung ausgenommen zu werden. 
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/4aac6314-5202-469d-a432-164d78b94645" />
+
+Klicken Sie auf `Disable optimization` und in dem anschließenden Dialog auf `Zulassen`. 
+
+Sie können die App nun wieder schließen. Die Einrichtung ist jetzt abgeschlossen. 
+
+## Schritt 4: Öffnen Sie nun die FOSSWarn App
+
+Die App fragt nun, als Erstes danach welchen psuh distributor Sie nutzen wollen. Wählen Sie hier entweder ntfy oder sunup. 
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/331956d7-83d3-4399-87b1-a9e28575c38d" />
+
+Durchlaufen Sie nun die Einführung und erteilen Sie die Berechtigungen für Benachrichtigungen und die Ausnahme für die Akku-Optimierung. 
+
+(nur für ntfy bei frischer Installation)
+Gehen Sie nun nochmal zurück in die ntfy App. Die App zeigt nun neue Hinweise an und fragt danach die Akku Optimierung zu deaktivieren soweit auf Websockets umzustellen. Klicken Sie auf "Jetzt aktivieren" und "Jetzt beheben". Dieser Schritt könnte etwas Nutzerfreundlicher sein und wird sich hoffentlich in Zukunft verbessern. Wechseln Sie nun zurück in FOSSWarn.
+
+Sie landen nun in der Übersicht. Als Nächstes müssen Sie einen Ort hinterlegen, für den Sie Benachrichtigungen erhalten möchten. 
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/44227de2-597c-47b8-95f1-32a55f4bf5b5" />
+
+Wechseln Sie dafür auf den Reiter "Meine Orte" und klicken Sie auf das Plus unten rechts. Es öffnen sich ein neues Fenster. Suchen Sie nun nach einem beliebigen Ort und klicken Sie auf einen der Vorschläge.
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/877ab043-ba6e-4d2c-83f1-fc1fdd263a3c" />
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/016fffe0-dc99-4ab8-a67f-64ef1edd6d6c" />
+
+<img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/4a7a268a-8108-4b8f-933e-7278546949a3" />
+
+Ihnen wird nun eine Vorschau angezeigt, welches Gebiet Sie ausgewählt haben. Mit dem Schieberegler unten, können Sie die Größe des Bereichs ändern. Klicken Sie anschließend auf `Ort hinzufügen`.
+
+
+
+Es dauert einen kurzen Moment und es erscheint die Meldung `Warten Sie, bis die Push-Registriebung abgeschlossen ist" und anschließend ein "Erfolgreich Registriert".
+
+Sie haben nun erfolgreich Ihren ersten Ort hinterlegt. Sie können nun beliebig viele weitere Orte mit dem gleichen Vorgehen hinterlegen.
+
+**Hinweis für den Fall, dass hier Probleme auftreten:**
+Die ganze Infrastruktur ist noch neu und daher kann es noch ab und an sein, dass etwas noch nicht so ganz Rund läuft.  Für den Fall, dass Sie einen Fehler bekommen bei der Registrierung mit dem ntfy Server, probieren Sie folgende Lösungsschritte: 
+
+1. Versuchen Sie noch einen anderen Server. Es kann sein, dass der kde Server derzeit überlastet ist. Wir arbeiten daran, das zu verbessern, aber noch kann das ab und zu passieren. Hier finden Sie eine Liste von mit bekannten ntfy Servern: 
+- https://push.tchncs.de/
+
+2. Versuchen Sie einen anderen Distributor wie sunup oder NextPush.
+
+
+
