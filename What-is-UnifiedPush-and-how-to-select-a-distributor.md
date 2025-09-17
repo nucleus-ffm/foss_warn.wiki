@@ -16,7 +16,6 @@ If you already have a distributor installed choose this distributor in the selec
 
 Here is a incomplete list of push ntfy servers you could choose: 
 - [ntfy.tedomum.net](https://ntfy.tedomum.net/) 	🇫🇷 France
-- [ntfy.jae.fi](https://ntfy.jae.fi/) 	🇫🇮 Finland
 - [ntfy.adminforge.de](https://ntfy.adminforge.de/) 	🇩🇪 Germany
 - [ntfy.envs.net](https://ntfy.envs.net/) 	🇩🇪 Germany
 - [ntfy.mzte.de](https://ntfy.mzte.de/) 	🇩🇪 Germany
