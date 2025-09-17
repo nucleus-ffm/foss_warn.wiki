@@ -12,7 +12,21 @@ The whole project is about implementing a free and opensource infrastructure whi
 If you already have a distributor installed choose this distributor in the selection menu. If you do not have a distributor installed, take a look at the overview which distributors are available for your platform. [To the overview](https://unifiedpush.org/users/distributors). If you don't know which one to choose, try `nfty`.
 
 ### for nfty: Which default server should I use?
-**Do not use the default (ntfy.sh) server.** This server has a rate limit of 250 notifications per day for each publisher. We can therefore not accept subscriptions with this push server. Please change the default server in the settings of the ntfy app and select, e.g., `https://unifiedpush.kde.org`. 
+**Do not use the default (ntfy.sh) server.** This server has a rate limit of 250 notifications per day for each publisher. We can therefore not accept subscriptions with this push server. Please change the default server in the settings of the ntfy app and select, e.g., ~`https://unifiedpush.kde.org`~ The KDE's ntfy server has some issues at the moment due to DDOS attacts. So sadly, you should choose another one. 
+
+Here is a incomplete list of push ntfy servers you could choose: 
+- [ntfy.tedomum.net](https://ntfy.tedomum.net/) 	🇫🇷 France
+- [ntfy.jae.fi](https://ntfy.jae.fi/) 	🇫🇮 Finland
+- [ntfy.adminforge.de](https://ntfy.adminforge.de/) 	🇩🇪 Germany
+- [ntfy.envs.net](https://ntfy.envs.net/) 	🇩🇪 Germany
+- [ntfy.mzte.de](https://ntfy.mzte.de/) 	🇩🇪 Germany
+- [ntfy.hostux.net](https://ntfy.hostux.net/) 	🇫🇷 France
+- [ntfy.fossman.de](https://ntfy.fossman.de/) 	🇩🇪 Germany
+- [https://push.tchncs.de/](https://push.tchncs.de/) 	🇩🇪 Germany
+
+If you know more reliable push servers, please give me a hint, and I will extend this list.
+Please be aware that server operators can log your messages. We are using encrypted push messages, so this should not be an issue.
+
 
 If you don't change the server, the default FOSS Public Alert Server instance will not accept any subscriptions with this server. So if you get the error message `Your UnifiedPush Server ntfy.sh is blocked`, please check the ntfy app and change the default server. You can reset the push configuration in FOSS Warn under developer options and "troubleshoot notifications."
 
@@ -64,7 +78,7 @@ Sie sehen nun die Übersichtsseite der ntfy app. Bisher gibt es dort nichts zu s
 
 Scrollen Sie etwas runter bis zu dem Menüpunkt `Standard-Server`. Dort sehen Sie, dass der voreingestellte Server `ntfy.sh` ist. 
 
-Klicken Sie auf dem Menüpunkt. In dem Textfenster können Sie nun einen neuen Server eintragen. Es gibt einige frei nutzbare Server, die Sie hier eintragen können. Wir stellen bspw zusammen mit KDE den Server `https://unifiedpush.kde.org` zur Verfügung. Tragen Sie diesen Server in das Textfeld ein und bestätigen Sie den Dialog mit `ok`.
+Klicken Sie auf dem Menüpunkt. In dem Textfenster können Sie nun einen neuen Server eintragen. Es gibt einige frei nutzbare Server, die Sie hier eintragen können. ~Wir stellen bspw zusammen mit KDE den Server `https://unifiedpush.kde.org` zur Verfügung.~ Der KDE Server unter `/unifiedpush.kde.org` hat derzeit Probleme mit DDOS Angriffen und ist daher leider schlecht zu erreichen. Weiter [oben](https://github.com/nucleus-ffm/foss_warn/wiki/What-is-UnifiedPush-and-how-to-select-a-distributor/#for-nfty-which-default-server-should-i-use) finden Sie eine Liste mit Alternativen. Suchen Sie einen Server aus und tragen Sie diesen Server in das Textfeld ein und bestätigen Sie den Dialog mit `ok`.
 
 <img width="216" height="480" alt="grafik" src="https://github.com/user-attachments/assets/24efc1b3-9842-43b5-a539-d73f94cfe2df" />
 
@@ -115,8 +129,7 @@ Sie haben nun erfolgreich Ihren ersten Ort hinterlegt. Sie können nun beliebig 
 **Hinweis für den Fall, dass hier Probleme auftreten:**
 Die ganze Infrastruktur ist noch neu und daher kann es noch ab und an sein, dass etwas noch nicht so ganz Rund läuft.  Für den Fall, dass Sie einen Fehler bekommen bei der Registrierung mit dem ntfy Server, probieren Sie folgende Lösungsschritte: 
 
-1. Versuchen Sie noch einen anderen Server. Es kann sein, dass der kde Server derzeit überlastet ist. Wir arbeiten daran, das zu verbessern, aber noch kann das ab und zu passieren. Hier finden Sie eine Liste von mit bekannten ntfy Servern: 
-- https://push.tchncs.de/
+1. Versuchen Sie noch einen anderen Server. Es kann sein, dass der kde Server derzeit überlastet ist. Wir arbeiten daran, das zu verbessern, aber noch kann das ab und zu passieren. Weiter [oben](https://github.com/nucleus-ffm/foss_warn/wiki/What-is-UnifiedPush-and-how-to-select-a-distributor/#for-nfty-which-default-server-should-i-use), finden Sie eine Liste mit Alternativen ntfy Servern. 
 
 2. Versuchen Sie einen anderen Distributor wie sunup oder NextPush.
 
