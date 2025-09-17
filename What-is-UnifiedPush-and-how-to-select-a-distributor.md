@@ -14,7 +14,7 @@ If you already have a distributor installed choose this distributor in the selec
 ### for nfty: Which default server should I use?
 **Do not use the default (ntfy.sh) server.** This server has a rate limit of 250 notifications per day for each publisher. We can therefore not accept subscriptions with this push server. Please change the default server in the settings of the ntfy app and select, e.g., ~`https://unifiedpush.kde.org`~ The KDE's ntfy server has some issues at the moment due to DDOS attacts. So sadly, you should choose another one. 
 
-Here is a incomplete list of push ntfy servers you could choose: 
+Here is an incomplete list of push ntfy servers you could choose: 
 - [ntfy.tedomum.net](https://ntfy.tedomum.net/) 	🇫🇷 France
 - [ntfy.adminforge.de](https://ntfy.adminforge.de/) 	🇩🇪 Germany
 - [ntfy.envs.net](https://ntfy.envs.net/) 	🇩🇪 Germany
