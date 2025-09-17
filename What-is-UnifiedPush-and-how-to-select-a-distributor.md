@@ -21,7 +21,7 @@ Here is a incomplete list of push ntfy servers you could choose:
 - [ntfy.mzte.de](https://ntfy.mzte.de/) 	🇩🇪 Germany
 - [ntfy.hostux.net](https://ntfy.hostux.net/) 	🇫🇷 France
 - [ntfy.fossman.de](https://ntfy.fossman.de/) 	🇩🇪 Germany
-- [https://push.tchncs.de/](https://push.tchncs.de/) 	🇩🇪 Germany
+- [push.tchncs.de/](https://push.tchncs.de/) 	🇩🇪 Germany
 
 If you know more reliable push servers, please give me a hint, and I will extend this list.
 Please be aware that server operators can log your messages. We are using encrypted push messages, so this should not be an issue.
