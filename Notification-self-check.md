@@ -26,6 +26,8 @@ This checks if your selected server is known for issues. This check is mainly to
 This check tries to subscribe to the FOSS Public Alert Server to check if the server accepts your set-up and is able to send you push notifications. The subscription is after the check is removed again. If one of the previous checks failed, this check will also fail. As a result of this test, you should see a notification with "Successfully subscribed". 
 
 ### Notification check
-This checks if the send notification from the test subscription actually arrives at the device. If this check failed but the subscription check passed, check if you disabled some notification channels (FOSSWarn settings -> open Android notification settings), or if the distributor app is battery optimized or is missing some permissions. If this check was also successful, the complete notification chain from our server to your device is working. You can 
+This checks if the send notification from the test subscription actually arrives at the device. If this check failed but the subscription check passed, check if you disabled some notification channels (FOSSWarn settings -> open Android notification settings), or if the distributor app is battery optimized or is missing some permissions. If this check was also successful, the complete notification chain from our server to your device is working.
 
 
+Do you want to help improve this page? Please get in touch with us.
+_Last update: 9.11.25_
