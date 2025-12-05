@@ -19,6 +19,8 @@ A lot of users complain about missing tools to verify that the push notification
 - if the selected server is known for issues
 - if the notification arrives on the device
 
+There is also a new wikipage to explain the tests: https://github.com/nucleus-ffm/foss_warn/wiki/Notification-self-check
+
 ## Simpler way to change the unifiedpush distributor
 This update adds a new dialogue to easily change the used UnifiedPush distributor. This also automatically updates every subscription with the new push notification configuration. 
 
