@@ -9,6 +9,7 @@ Welcome to the FOSS Warn Wiki
 ## I want to read the release notes:
 - [0.8.0](https://github.com/nucleus-ffm/foss_warn/wiki/Release-notes-for-FOSSWarn-0.8.0)
 - [1.0.0](https://github.com/nucleus-ffm/foss_warn/wiki/Release-notes-for-FOSSWarn-1.0.0)
+- [1.0.1](https://github.com/nucleus-ffm/foss_warn/wiki/Release-notes-for-FOSSWarn-1.0.1)
 
 ## I want to learn more about this project and how FOSSWarn needs my help
 - [Onboarding document and how you can help](https://github.com/nucleus-ffm/foss_warn/wiki/Onboarding-document)
