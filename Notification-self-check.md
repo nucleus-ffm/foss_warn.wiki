@@ -32,4 +32,4 @@ This checks if the send notification from the test subscription actually arrives
 
 
 Do you want to help improve this page? Please get in touch with us.
-_Last update: 9.11.25_
+_Last update: 15.02.26_
