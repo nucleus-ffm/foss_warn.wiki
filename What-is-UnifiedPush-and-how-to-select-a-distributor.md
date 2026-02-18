@@ -25,16 +25,20 @@ The whole project is about implementing a free and opensource infrastructure whi
 If you already have a distributor installed choose this distributor in the selection menu. If you do not have a distributor installed, take a look at the overview which distributors are available for your platform. [To the overview](https://unifiedpush.org/users/distributors). If you don't know which one to choose, try `nfty`.
 
 ### for nfty: Which default server should I use?
-**Do not use the default (ntfy.sh) server.** This server has a rate limit of 250 notifications per day for each publisher. We can therefore not accept subscriptions with this push server. Please change the default server in the settings of the ntfy app and select, e.g., ~`https://unifiedpush.kde.org`~ The KDE's ntfy server has some issues at the moment due to DDOS attacts. So sadly, you should choose another one. 
+**Do not use the default (ntfy.sh) server.** This server has a rate limit of 250 notifications per day for each publisher. We can therefore not accept subscriptions with this push server. Please change the default server in the settings of the ntfy app and select a different one.
 
 Here is an incomplete list of push ntfy servers you could choose: 
-- [ntfy.tedomum.net](https://ntfy.tedomum.net/) 	🇫🇷 France
-- [ntfy.adminforge.de](https://ntfy.adminforge.de/) 	🇩🇪 Germany
-- [ntfy.envs.net](https://ntfy.envs.net/) 	🇩🇪 Germany
-- [ntfy.mzte.de](https://ntfy.mzte.de/) 	🇩🇪 Germany
-- [ntfy.hostux.net](https://ntfy.hostux.net/) 	🇫🇷 France
-- [ntfy.fossman.de](https://ntfy.fossman.de/) 	🇩🇪 Germany
-- [push.tchncs.de/](https://push.tchncs.de/) 	🇩🇪 Germany
+- [ntfy.adminforge.de](https://ntfy.adminforge.de/)  🇩🇪 Germany
+- [ntfy.envs.net](https://ntfy.envs.net/) 	     🇩🇪 Germany
+- [ntfy.mzte.de](https://ntfy.mzte.de/) 	     🇩🇪 Germany
+- [ntfy.hostux.net](https://ntfy.hostux.net/) 	     🇫🇷 France
+- [push.tchncs.de/](https://push.tchncs.de/) 	     🇩🇪 Germany
+
+These servers might work, but we might get rate-limited:
+- [ntfy.tedomum.net](https://ntfy.tedomum.net/)      🇫🇷 France
+- [ntfy.fossman.de](https://ntfy.fossman.de/) 	     🇩🇪 Germany
+
+Notice: The server under `unifiedpush.kde.org` was quite unreliable in the past. We can not recommend using it. This might change in the future.
 
 If you know more reliable push servers, please give me a hint, and I will extend this list.
 Please be aware that server operators can log your messages. We are using encrypted push messages, so this should not be an issue.
@@ -154,4 +158,5 @@ Um den UnifiedPush distributor zu wechslen, gehen Sie in die Einstellungen von F
 
 
 
+*last update: 18.02.2026*
 
