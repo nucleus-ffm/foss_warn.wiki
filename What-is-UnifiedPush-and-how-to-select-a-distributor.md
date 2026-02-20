@@ -35,7 +35,7 @@ Here is an incomplete list of push ntfy servers you could choose:
 - [push.tchncs.de/](https://push.tchncs.de/) 	     🇩🇪 Germany
 
 These servers might work, but we might get rate-limited:
-- [ntfy.tedomum.net](https://ntfy.tedomum.net/)      🇫🇷 France
+- [ntfy.tedomum.fr](https://ntfy.tedomum.fr)         🇫🇷 France
 - [ntfy.fossman.de](https://ntfy.fossman.de/) 	     🇩🇪 Germany
 
 Notice: The server under `unifiedpush.kde.org` was quite unreliable in the past. We can not recommend using it. This might change in the future.
