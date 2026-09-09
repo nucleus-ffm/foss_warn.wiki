@@ -1,3 +1,5 @@
+**Diese Seite ist evtl. nicht mehr aktuell**
+
 Diese Seite versucht, übliche Fehler zu Beschreiben und eine mögliche Lösung dafür anzubieten.
 
 ## **Akkuoptimierung**
